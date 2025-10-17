@@ -31,7 +31,7 @@ export const mockData = {
       title: 'Digital Marketing Specialist',
       issuer: 'Marketing Institute',
       date: 'June 2023',
-      image: 'https://images.unsplash.com/photo-1432888622747-4eb9a8f2c293?w=600&h=400&fit=crop'
+      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop'
     },
     {
       title: 'Leadership and Management Excellence',
